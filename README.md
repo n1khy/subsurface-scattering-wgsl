@@ -7,7 +7,7 @@
 > **Real-Time Separable Screen-Space Subsurface Scattering (SSSS) & Translucency Engine in WebGPU / WGSL**  
 > *Two-pass separable bilateral diffusion, Jimenez 6-term Gaussian dipole sums, and back-surface thin-membrane transmission for human skin, marble, and jade.*
 
-[![CI](https://github.com/nff747/subsurface-scattering-wgsl/actions/workflows/ci.yml/badge.svg)](https://github.com/nff747/subsurface-scattering-wgsl/actions)
+[![CI](https://github.com/n1khy/subsurface-scattering-wgsl/actions/workflows/ci.yml/badge.svg)](https://github.com/n1khy/subsurface-scattering-wgsl/actions)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![WebGPU](https://img.shields.io/badge/WebGPU-Enabled-cyan.svg)](https://w3.org/TR/webgpu/)
 [![Vitest](https://img.shields.io/badge/Tested%20With-Vitest-green.svg)](https://vitest.dev/)
@@ -134,7 +134,7 @@ npm run benchmark
 
 ## 📜 License
 
-Apache 2.0 &copy; 2026 [nff747](https://github.com/nff747). Authored with high-performance WebGPU graphics architectures.
+Apache 2.0 &copy; 2026 [n1khy](https://github.com/n1khy). Authored with high-performance WebGPU graphics architectures.
 
 ---
 
@@ -144,4 +144,4 @@ This project is licensed under the [Apache-2.0 License](LICENSE).
 
 ---
 
-*A component of the [Lunar Paradox](https://lunarparadox.com) applied systems & graphics laboratory. Engineered by nff747.*
+*A component of the [Lunar Paradox](https://lunarparadox.com) applied systems & graphics laboratory. Engineered by n1khy.*

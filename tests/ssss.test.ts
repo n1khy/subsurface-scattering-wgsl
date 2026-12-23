@@ -153,6 +153,7 @@ describe('WGSL Shader Source Verification', () => {
     expect(separableSSSSShader).toContain('maxDepthError');
 
     expect(translucencyShader).toContain('@compute');
+    expect(translucencyShader).toContain('vec2<i32>(textureDimensions(inNormalTex))');
     expect(translucencyShader).toContain('thicknessScale');
     expect(translucencyShader).toContain('translucencyColor');
   });

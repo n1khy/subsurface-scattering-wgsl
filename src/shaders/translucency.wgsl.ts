@@ -23,7 +23,7 @@ struct TranslucencyUniforms {
 @compute @workgroup_size(16, 16)
 fn main(@builtin(global_invocation_id) id: vec3<u32>) {
   let coords = vec2<i32>(id.xy);
-  let dims = textureDimensions(inNormalTex);
+  let dims = vec2<i32>(textureDimensions(inNormalTex));
 
   if (coords.x >= dims.x || coords.y >= dims.y) {
     return;

@@ -1,6 +1,0 @@
-services:
-  subsurface-scattering-wgsl:
-    build: .
-    container_name: subsurface-scattering-wgsl-dev
-    volumes:
-      - .:/app

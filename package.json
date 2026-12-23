@@ -38,5 +38,11 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/n1khy/subsurface-scattering-wgsl.git"
-  }
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+  ]
 }
